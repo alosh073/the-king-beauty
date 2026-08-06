@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>متجر الملك</title>
+
+<style>
+
+body {
+  background-color: #fff0f5;
+  font-family: Arial;
+  text-align: center;
+  direction: rtl;
+}
+
+.logo {
+  font-size: 30px;
+  color: #d4af37;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+h1 {
+  color: #d63384;
+  font-size: 40px;
+}
+
+.product {
+  background: white;
+  width: 260px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.price {
+  color: green;
+  font-size: 22px;
+}
+
+button {
+  background-color: #d63384;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 10px;
+}
+
+button:hover {
+  background-color: purple;
+}
+
+.contact {
+  margin-top: 30px;
+  background: white;
+  padding: 15px;
+}
+
+.cart {
+  background: white;
+  padding: 10px;
+  margin: 15px auto;
+  width: 200px;
+  border-radius: 10px;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="logo">
+👑 THE KING 👑
+</div>
+
+
+<h1>The King Beauty 💄</h1>
+
+
+<div class="cart">
+🛒 السلة: <span id="cart">0</span> منتجات
+</div>
+
+
+<p>
+أهلاً بكم في متجر الملك<br>
+مكياجات - اكسسوارات - أزهار - هدايا
+</p>
+
+
+<div class="product">
+
+<h2>عطر ملكي 👑</h2>
+
+<p>عطر فاخر برائحة جميلة</p>
+
+<p class="price">25$</p>
+
+<button onclick="buy('عطر ملكي')">شراء</button>
+
+</div>
+
+
+
+<div class="product">
+
+<h2>روج فاخر 💄</h2>
+
+<p>ألوان جميلة وثابتة</p>
+
+<p class="price">10$</p>
+
+<button onclick="buy('روج فاخر')">شراء</button>
+
+</div>
+
+
+
+<div class="product">
+
+<h2>كريم وجه ✨</h2>
+
+<p>للعناية بالبشرة</p>
+
+<p class="price">15$</p>
+
+<button onclick="buy('كريم وجه')">شراء</button>
+
+</div>
+
+
+
+<div class="product">
+
+<h2>ماسكارا 👁️</h2>
+
+<p>رموش كثيفة وجميلة</p>
+
+<p class="price">15 ألف ل.س</p>
+
+<button onclick="buy('ماسكارا')">شراء</button>
+
+</div>
+<div class="product">
+
+<h2>بودرة وجه ✨</h2>
+
+<p>لمسة ناعمة للبشرة</p>
+
+<p class="price">12$</p>
+
+<button onclick="buy('بودرة وجه')">شراء</button>
+
+</div>
+
+
+
+<div class="product">
+
+<h2>كريم شعر 💇</h2>
+
+<p>عناية وترطيب للشعر</p>
+
+<p class="price">18$</p>
+
+<button onclick="buy('كريم شعر')">شراء</button>
+
+</div>
+
+
+
+<div class="product">
+
+<h2>شامبو فاخر 🧴</h2>
+
+<p>لشعر صحي ولامع</p>
+
+<p class="price">14$</p>
+
+<button onclick="buy('شامبو فاخر')">شراء</button>
+
+</div>
+
+
+
+<div class="product">
+
+<h2>طلاء أظافر 💅</h2>
+
+<p>ألوان جميلة</p>
+
+<p class="price">6$</p>
+
+<button onclick="buy('طلاء أظافر')">شراء</button>
+
+</div>
+
+
+
+<div class="product">
+
+<h2>أحمر خدود 🌸</h2>
+
+<p>لون طبيعي للوجه</p>
+
+<p class="price">9$</p>
+
+<button onclick="buy('أحمر خدود')">شراء</button>
+
+</div>
+
+
+
+<div class="contact">
+
+<h2>تواصل معنا 📞</h2>
+
+<p>واتساب: 000000000</p>
+
+<p>📍 عامودا - شارع الفاتورة - قيصرية الملك</p>
+
+<p>🚚 التوصيل ضمن مدينة عامودا فقط</p>
+
+</div>
+
+
+
+<script>
+
+let cart = 0;
+
+function buy(product) {
+
+cart++;
+
+document.getElementById("cart").innerHTML = cart;
+
+alert("تم إضافة " + product + " إلى السلة 🛒");
+
+}
+
+</script>
+
+
+</body>
+
+</html>
